@@ -18,7 +18,7 @@
 
 - 🛠️ I build **backend systems in Java** that stay correct under concurrency and failure.
 - 📊 **2 years as a Data Engineer at Jio**: terabyte-scale pipelines on HDFS with **PySpark, Hive and Airflow**, with KPIs defined in SQL and shipped through CI/CD.
-- 🎓 **IIT Delhi M.Tech**, with a systems background: an LLVM compiler backend for my thesis, plus OS kernel work in xv6.
+- 🎓 **IIT Delhi M.Tech**, with a systems background: my thesis was on LLVM code generation for a custom SIMT GPU, and I modified the xv6 kernel (scheduler, signals and system calls).
 
 ---
 
