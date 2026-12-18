@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/lakshya-kharayat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:lakshya.kharayat448@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Open%20to-Backend%20%7C%20SDE%20%7C%20Data%20Eng-2ea44f?style=for-the-badge" alt="Open to roles">
-  <img src="https://img.shields.io/badge/Delhi%20NCR%20%2F%20Remote-555?style=for-the-badge" alt="Location">
+  <img src="https://img.shields.io/badge/Anywhere%20in%20India%20%2F%20Remote-555?style=for-the-badge" alt="Location">
 </p>
 
 ---
@@ -18,7 +18,7 @@
 
 - 🛠️ I build **backend systems in Java** that stay correct under concurrency and failure.
 - 📊 **2 years as a Data Engineer at Jio**: terabyte-scale pipelines on HDFS with **PySpark, Hive and Airflow**, with KPIs defined in SQL and shipped through CI/CD.
-- 🎓 **IIT Delhi M.Tech**, with a systems background: my thesis was on LLVM code generation for a custom SIMT GPU, and I modified the xv6 kernel (scheduler, signals and system calls).
+- 🎓 **IIT Delhi M.Tech**, with a systems background: an LLVM compiler backend for my thesis, plus OS kernel work in xv6.
 
 ---
 
